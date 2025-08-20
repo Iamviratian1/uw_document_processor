@@ -1,0 +1,15 @@
+requests==2.32.3
+boto3==1.28.0
+pymongo==4.4.0
+openai==0.27.0
+langchain==0.0.255
+fastapi==0.112.2
+fastapi-cli==0.0.5
+pdf2image==1.17.0
+Pillow==10.1.0
+python-multipart==0.0.9
+uvicorn==0.30.6
+botocore
+amazon-textract-caller
+amazon-textract-response-parser
+aioboto3

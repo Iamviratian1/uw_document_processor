@@ -1,0 +1,12 @@
+env
+slm-engine/uploaded_data
+slm-engine/src/.env
+*/.env
+*/.venv
+venv
+.venv
+__pycache__
+*/*/.env
+*/logs
+slm-engine/logs
+slm-engine/src/logs
